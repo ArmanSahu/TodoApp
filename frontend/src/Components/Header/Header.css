@@ -1,0 +1,70 @@
+.headerContainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.7rem 2rem;
+    gap: 2rem;
+}
+
+.logoContainer{
+    display: flex;
+    flex: 1;
+    align-items: center;
+}
+.logoContainer p{
+    font-size: 2rem;
+    padding:0.5rem 0.5rem;
+    color: rgb(14, 18, 255);
+    font-weight: 600;
+    text-shadow: 0px 3px 10px rgba(1, 4, 140, 0.8);
+}
+
+.navbarContainer{
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.navbarContainer a{
+    text-decoration: none;
+    color: rgba(251, 252, 254, 0.89);
+    font-size: 1rem;
+    transition: all 0.1s ease;
+}
+
+.navigationLinks{
+    display: flex;
+    gap: 3rem;
+}
+
+.auth{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 2rem;
+    align-items: center;
+}
+.auth button{
+    padding: 0.5rem 1.5rem;
+    background:linear-gradient(to right,black,blue);
+    cursor: pointer;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 255, 0.756);
+    box-shadow: 0px 1px 5px rgba(0, 0, 255, 0.756);
+    transition: all 0.2s ease;
+}
+.auth button:hover{
+    background-color:#1d4ed8;
+    transform: translateY(-1px);
+     box-shadow: 0px 5px 14px rgba(0, 0, 255, 0.756);
+}
+.auth button:active{
+    transform: translateY(0);
+    box-shadow:0 3px 6px rgba(0,0,0,0.2);
+}
+.navbarContainer a:hover{
+    color:  rgba(4, 68, 207, 0.941);
+    transform: translateY(-1px);
+    text-shadow: 0px 5px 14px rgba(0, 0, 255, 0.756);;
+}

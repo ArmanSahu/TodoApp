@@ -1,0 +1,52 @@
+.heroContainer{
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 0;
+    gap:1rem;
+}
+.contenContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+
+    flex: 1;
+}
+.imageContainer{
+    display: flex;
+    justify-content: flex-start;
+    flex: 1.5;
+}
+.imageContainer img{
+    height: 30rem;
+    width: 30rem;
+    padding: 0 5rem;
+    object-fit: cover;
+}
+.innerContainer{
+    padding: 2rem 0;
+}
+.innerContainer h3{
+
+}
+.innerContainer p{
+    color: rgb(18, 121, 210);
+}
+.innerContainer button{
+    padding: 1em 1.5em;
+    background: linear-gradient(to right,black,blue);
+    border: 1px solid silver;
+    box-shadow: 1px 1px 14px rgba(192, 192, 192, 0.8);
+    cursor: pointer;
+    border-radius: 7px;
+    transition: all 0.2s ease;
+    font-weight: 700;
+}
+
+.innerContainer button:hover{
+    box-shadow: 1px 1px 14px rgba(192, 192, 192, 1);
+    transform: translateY(-2px);
+}
+.innerContainer button:active{
+    box-shadow: 1px 1px 14px rgba(192, 192, 192, 0.003);
+    transform: translateY(0px);
+}
