@@ -1,8 +1,8 @@
 .heroContainer{
     display: flex;
     justify-content: space-between;
-    padding: 2rem 0;
     gap:1rem;
+    padding-top: 4rem;
 }
 .contenContainer{
     display: flex;
@@ -21,6 +21,7 @@
     width: 30rem;
     padding: 0 5rem;
     object-fit: cover;
+   
 }
 .innerContainer{
     padding: 2rem 0;
